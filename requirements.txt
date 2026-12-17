@@ -1,4 +1,6 @@
-app.py
-linear.pkl
-requirements.txt
-templates/index.html
+Flask
+numpy
+pandas
+scikit-learn
+joblib
+gunicorn
